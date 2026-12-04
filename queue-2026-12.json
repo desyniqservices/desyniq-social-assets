@@ -6,6 +6,34 @@
  "organization": "6b0d5045078e391211d4d665",
  "posts": [
   {
+   "id": "D06",
+   "dueAt": "2026-12-14T18:00:00+05:00",
+   "type": "carousel",
+   "linkedin_pdf": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D06-carousel.pdf",
+   "pdf_title": "Case study: an AI translator that gets the tone right",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D06-1.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D06-2.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D06-3.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D06-4.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D06-5.png"
+   ],
+   "alt": "Case study carousel for an AI translator app: tone control (casual, formal, professional), annotated Context Card screen, camera, conversation and offline modes.",
+   "li": "AI translator app case study: translation is more than words. It's tone.\n\nThe same sentence needs different wording for a friend, an elder or a client. Word-for-word translation misses that.\n\nFor this mobile app, we designed tone as a visible control, not a hidden setting:\n• A formality slider (Casual, Formal, Professional) right on the result\n• A context card that explains when to use each version\n• Alternative phrasings, each one tap to copy\n• Camera, live conversation and offline modes for real-world moments\n\nSwipe through the design decisions.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#CaseStudy #AIProductDesign #MobileAppDesign #UXDesign #UIDesign",
+   "ig": "Case study: an AI translator that gets the tone right.\n\nWe designed tone as a control: casual, formal or professional, right on the result, plus camera, conversation and offline modes. Swipe for the design decisions.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#casestudy #aiproductdesign #mobileappdesign #uxdesign #uidesign"
+  },
+  {
+   "id": "D08",
+   "dueAt": "2026-12-16T18:00:00+05:00",
+   "type": "image",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D08.png"
+   ],
+   "alt": "Five-star client review: tremendously talented and a pleasure to work with each and every time.",
+   "li": "Client feedback on our mobile app design work.\n\nKind words like these mean a lot, and they come from doing the basics well every time: clear communication, careful screens and work delivered as promised.\n\nThank you for trusting us with your product.\n\nHave an app that needs design? Let's talk.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#ClientFeedback #MobileAppDesign #UIDesign #UXDesign #ProductDesign",
+   "ig": "Client feedback on our mobile app design work. Thank you for trusting us with your product.\n\nHave an app that needs design? Let's talk.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#clientfeedback #mobileappdesign #uidesign #uxdesign #productdesign"
+  },
+  {
    "id": "D11",
    "dueAt": "2026-12-21T18:00:00+05:00",
    "type": "carousel",
@@ -62,6 +90,23 @@
    "ig": "Happy holidays from DESYNIQ. Thank you for following our work this year. See you in 2027.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#happyholidays #designagency #desyniq"
   },
   {
+   "id": "D16",
+   "dueAt": "2026-12-28T18:00:00+05:00",
+   "type": "carousel",
+   "linkedin_pdf": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D16-carousel.pdf",
+   "pdf_title": "Case study: a GPS app that keeps drivers one step ahead",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D16-1.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D16-2.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D16-3.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D16-4.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D16-5.png"
+   ],
+   "alt": "Case study carousel for a GPS navigation app: map home screen, annotated route result, trip options, leave or arrive time and traffic.",
+   "li": "GPS navigation app case study: give drivers the answer first.\n\nBefore turn-by-turn, a driver wants three things: how long, how far and why this way.\n\nFor this mobile app, we kept the map as the hero and made every decision easy to read:\n• Search, weather and tools on one calm home screen\n• Time and distance first, with the reason for the route in plain words\n• Start, add stops or share in one tap\n• Trip options to avoid tolls, highways or ferries, and plan around traffic\n\nSwipe through the design decisions.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#CaseStudy #MobileAppDesign #NavigationApp #UXDesign #UIDesign",
+   "ig": "Case study: a GPS app that keeps drivers one step ahead.\n\nThe map stays the hero, the answer comes first, and trip options are in plain words. Swipe for the design decisions.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#casestudy #mobileappdesign #navigationapp #uxdesign #uidesign"
+  },
+  {
    "id": "D17",
    "dueAt": "2026-12-29T18:00:00+05:00",
    "type": "video",
@@ -69,6 +114,17 @@
    "title": "Design Decisions 06/100: Shops and search need an end.",
    "li": "Infinite scroll vs Load more: which one fits your product?\n\nDesign Decisions 06/100.\n\nInfinite scroll works for feeds people browse with no goal. In a shop or search results, it pushes the footer, filters and contact links out of reach, and people lose their place when they come back.\n\nThe better decision for goal-driven lists: a clear \"Load more\" button. People choose when to see more, keep their place, and can always reach the footer.\n\nFeeds can scroll forever. Shops and search need an end.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#UXDesign #EcommerceDesign #ProductDesign #DesignDecisions #UIDesign",
    "ig": "Infinite scroll, or \"Load more\"?\n\nFeeds can scroll forever. Shops and search need an end, so people can reach the footer and keep their place.\n\nDesign Decisions 06/100.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#uxdesign #ecommercedesign #uidesign #productdesign #designdecisions"
+  },
+  {
+   "id": "D18",
+   "dueAt": "2026-12-30T18:00:00+05:00",
+   "type": "image",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D18.png"
+   ],
+   "alt": "Five-star client review: a solid proposal with a clean UI and an enjoyable overall design. Recommended.",
+   "li": "Client feedback on a recent UI design project.\n\nA quick turnaround only matters when the work holds up. This client got both: a solid proposal, a clean UI and a design they enjoyed.\n\nThank you for the recommendation.\n\nNeed UI design for your product? Let's talk.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#ClientFeedback #UIDesign #UXDesign #ProductDesign #DesignAgency",
+   "ig": "Client feedback on a recent UI design project: clean UI, an enjoyable design and a quick turnaround. Thank you for the recommendation.\n\nNeed UI design for your product? Let's talk.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#clientfeedback #uidesign #uxdesign #productdesign #designagency"
   },
   {
    "id": "D19",
