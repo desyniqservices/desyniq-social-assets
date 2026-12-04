@@ -22,6 +22,15 @@
    "ig": "Every extra step is a reason to leave.\n\n3 checkout fixes: guest checkout, the full total early, and one clear pay button. Save this for your next checkout review.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#checkoutux #ecommercedesign #uxdesign #uidesign #productdesign"
   },
   {
+   "id": "D12",
+   "dueAt": "2026-12-22T18:00:00+05:00",
+   "type": "video",
+   "video": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D12.mp4",
+   "title": "Design Decisions 05/100: Make it undoable.",
+   "li": "Confirmation dialogs in UX: \"Are you sure?\" or Undo?\n\nDesign Decisions 05/100.\n\nAn \"Are you sure?\" dialog on every delete looks safe. In practice, people learn to tap \"Yes\" without reading, so it slows everyone down and still doesn't stop mistakes.\n\nThe better decision: act instantly and offer Undo. The action feels fast, and a mistake costs one tap to fix. Keep confirmations for the few actions that truly can't be reversed.\n\nMake it undoable. Skip the warning.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#UXDesign #ProductDesign #DesignDecisions #UIDesign #SaaSDesign",
+   "ig": "\"Are you sure?\" or Undo?\n\nPeople tap Delete without reading. Act instantly, offer Undo, and keep confirmations for what can't be reversed.\n\nDesign Decisions 05/100.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#uxdesign #uidesign #productdesign #designdecisions #saasdesign"
+  },
+  {
    "id": "D13",
    "dueAt": "2026-12-23T18:00:00+05:00",
    "type": "image",
@@ -31,6 +40,15 @@
    "alt": "Building something in 2027? Start with design. A change is easy in design, slower in code and costly after launch.",
    "li": "Product design for 2027: if you're building something next year, start with design.\n\nDesign is the cheapest place to change your mind. Moving a screen in a prototype is easy. Changing it in code is slower. Changing it after launch is costly, and your users feel it.\n\nWe design SaaS and AI products, websites and mobile apps, from first flows to final UI. Tell us what you're planning for 2027.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#ProductDesign #UXDesign #SaaS #Startups #UIUXDesign",
    "ig": "Building something in 2027? Start with design.\n\nIt's the cheapest place to change your mind: easy in design, slower in code, costly after launch.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#productdesign #uxdesign #uidesign #startups #saasdesign"
+  },
+  {
+   "id": "D14",
+   "dueAt": "2026-12-24T18:00:00+05:00",
+   "type": "video",
+   "video": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D14.mp4",
+   "title": "Change one value. Update every screen.",
+   "li": "Design tokens in design systems: change one value, update every screen.\n\nWithout tokens, a colour or corner radius is typed into every component by hand. Change it, and someone has to find all 40 places. Miss one, and the product slowly drifts apart.\n\nWith tokens, each decision has a name, like color.primary or radius.md. Change it once, and every button, card and input follows.\n\nOne decision. One token.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#DesignSystems #DesignTokens #UIDesign #ProductDesign #Figma",
+   "ig": "Change one value. Update every screen.\n\nDesign tokens give every colour, radius and spacing a name. Change it once and the whole product follows.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#designsystem #designtokens #uidesign #productdesign #figma"
   },
   {
    "id": "D15",
@@ -44,6 +62,24 @@
    "ig": "Happy holidays from DESYNIQ. Thank you for following our work this year. See you in 2027.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#happyholidays #designagency #desyniq"
   },
   {
+   "id": "D17",
+   "dueAt": "2026-12-29T18:00:00+05:00",
+   "type": "video",
+   "video": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D17.mp4",
+   "title": "Design Decisions 06/100: Shops and search need an end.",
+   "li": "Infinite scroll vs Load more: which one fits your product?\n\nDesign Decisions 06/100.\n\nInfinite scroll works for feeds people browse with no goal. In a shop or search results, it pushes the footer, filters and contact links out of reach, and people lose their place when they come back.\n\nThe better decision for goal-driven lists: a clear \"Load more\" button. People choose when to see more, keep their place, and can always reach the footer.\n\nFeeds can scroll forever. Shops and search need an end.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#UXDesign #EcommerceDesign #ProductDesign #DesignDecisions #UIDesign",
+   "ig": "Infinite scroll, or \"Load more\"?\n\nFeeds can scroll forever. Shops and search need an end, so people can reach the footer and keep their place.\n\nDesign Decisions 06/100.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#uxdesign #ecommercedesign #uidesign #productdesign #designdecisions"
+  },
+  {
+   "id": "D19",
+   "dueAt": "2026-12-31T18:00:00+05:00",
+   "type": "video",
+   "video": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D19.mp4",
+   "title": "Our 3 design priorities for 2027",
+   "li": "Product design priorities for 2027: our countdown.\n\n03. AI that explains itself: where answers come from, how sure it is, and an easy way to undo.\n02. Fewer steps to value: cut every screen that doesn't move people forward.\n01. Accessible by default: readable contrast, visible focus and clear labels from day one.\n\nNot louder. Just clear.\n\nPlanning a product for 2027? Talk to us.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#ProductDesign #UXDesign #AIUX #Accessibility #DesignTrends",
+   "ig": "3 design priorities for 2027.\n\n03 AI that explains itself. 02 Fewer steps to value. 01 Accessible by default.\n\nPlanning a product for 2027? Talk to us.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#productdesign #uxdesign #aiux #accessibility #designagency"
+  },
+  {
    "id": "D20",
    "dueAt": "2027-01-01T18:00:00+05:00",
    "type": "image",
@@ -54,5 +90,6 @@
    "li": "Happy New Year from DESYNIQ. 2027: not louder, just clear.\n\nGood products don't need to shout. They need to make sense the first time. That's the standard we bring to every SaaS and AI product, website and mobile app we design.\n\nPlanning a product this year? Let's talk.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#HappyNewYear #ProductDesign #UXDesign #DesignAgency #UIUXDesign",
    "ig": "2027: not louder. Just clear.\n\nGood products don't need to shout. They need to make sense the first time. Planning a product this year? Let's talk.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#happynewyear #productdesign #uxdesign #uidesign #designagency"
   }
- ]
+ ],
+ "note": "type video: LinkedIn one video asset {url: video, metadata.title: title}; Instagram metadata.instagram {type: reel, shouldShareToFeed: true} with one video asset."
 }
