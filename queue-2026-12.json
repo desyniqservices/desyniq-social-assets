@@ -1,0 +1,58 @@
+{
+ "channels": {
+  "linkedin": "6b0d52598541f09ecbf42e42",
+  "instagram": "6b0d51248541f09ecbf424c1"
+ },
+ "organization": "6b0d5045078e391211d4d665",
+ "posts": [
+  {
+   "id": "D11",
+   "dueAt": "2026-12-21T18:00:00+05:00",
+   "type": "carousel",
+   "linkedin_pdf": "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D11-carousel.pdf",
+   "pdf_title": "Checkout UX: 3 fixes that keep the sale",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D11-1.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D11-2.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D11-3.png",
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D11-4.png"
+   ],
+   "alt": "Checkout UX carousel: guest checkout, show the full total early, one clear pay button.",
+   "li": "Checkout UX design: every extra step is a reason to leave.\n\nForced accounts, shipping \"calculated later\" and surprise fees on the last screen are where carts get abandoned.\n\nThree fixes we use on every checkout:\n1. Let people buy as a guest. Offer an account after the order.\n2. Show the full total early, in the cart.\n3. One clear button with one clear price: \"Pay $139.32\".\n\nSwipe through for each fix.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#CheckoutUX #EcommerceDesign #UXDesign #ConversionRateOptimization #ProductDesign",
+   "ig": "Every extra step is a reason to leave.\n\n3 checkout fixes: guest checkout, the full total early, and one clear pay button. Save this for your next checkout review.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#checkoutux #ecommercedesign #uxdesign #uidesign #productdesign"
+  },
+  {
+   "id": "D13",
+   "dueAt": "2026-12-23T18:00:00+05:00",
+   "type": "image",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D13.png"
+   ],
+   "alt": "Launching in 2027? Design starts now. A Q1 to Q4 roadmap: Design, Build, Launch, Grow.",
+   "li": "Product design for 2027 launches: design starts now.\n\nIf a product is meant to launch next year, Q1 is when the research, flows and UI need to happen, before development starts and before the roadmap fills up.\n\nWe design SaaS and AI products, websites and mobile apps from first flows to final UI, and we're planning early-2027 projects now.\n\nTell us what you're building.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#ProductDesign #UXDesign #SaaS #Startups #UIUXDesign",
+   "ig": "Launching in 2027? Design starts now.\n\nQ1: design. Q2: build. Q3: launch. Q4: grow. Tell us what you're building.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#productdesign #uxdesign #uidesign #startups #saasdesign"
+  },
+  {
+   "id": "D15",
+   "dueAt": "2026-12-25T18:00:00+05:00",
+   "type": "image",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D15.png"
+   ],
+   "alt": "Happy holidays from DESYNIQ. Thank you for following our work this year. See you in 2027.",
+   "li": "Happy holidays from DESYNIQ.\n\nThank you for following our work this year: every like, comment, share and conversation. See you in 2027.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#HappyHolidays #DESYNIQ #DesignAgency",
+   "ig": "Happy holidays from DESYNIQ. Thank you for following our work this year. See you in 2027.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#happyholidays #designagency #desyniq"
+  },
+  {
+   "id": "D20",
+   "dueAt": "2027-01-01T18:00:00+05:00",
+   "type": "image",
+   "images": [
+    "https://raw.githubusercontent.com/desyniqservices/desyniq-social-assets/main/2026-12-D20.png"
+   ],
+   "alt": "2027. Not louder. Just clear. Happy New Year from DESYNIQ.",
+   "li": "Happy New Year from DESYNIQ. 2027: not louder, just clear.\n\nThis year we're helping teams ship products with fewer steps, clearer words and screens that respect people's time: SaaS and AI products, websites and mobile apps.\n\nLet's build yours.\n\nExplore our services: https://desyniq.co\nDiscuss your project: services@desyniq.co\nBook a call: https://lnkd.in/dbrDXK2w\n\n#HappyNewYear #ProductDesign #UXDesign #DesignAgency #UIUXDesign",
+   "ig": "2027: not louder. Just clear.\n\nFewer steps, clearer words, screens that respect people's time. Let's build yours.\n\nExplore our services: desyniq.co (link in bio)\nDiscuss your project: services@desyniq.co\n\n#happynewyear #productdesign #uxdesign #uidesign #designagency"
+  }
+ ]
+}
